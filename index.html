@@ -18,34 +18,33 @@
 <body>
 
   <section class="rating-section">
-    <img src="./images/icon-star.svg" alt="">
+    <figure>
+      <img  src="./images/icon-star.svg" alt="">
+    </figure>
     <h1>How did we do?</h1>
     <p>Please let us know how we did with your support request. All feedback is appreciated to help us improve our offering!</p>
 
-    <section class="rating-buttons">
+    <div class="rating-buttons">
       <button class="rating-btn" aria-label="Rate 1 out of 5">1</button>
       <button class="rating-btn" aria-label="Rate 2 out of 5">2</button>
       <button class="rating-btn" aria-label="Rate 3 out of 5">3</button>
       <button class="rating-btn" aria-label="Rate 4 out of 5">4</button>
       <button class="rating-btn" class="rating-btn" aria-label="Rate 5 out of 5">5</button>
-    </section>
+    </div>
 
     <button type="submit" id="submit-btn">SUBMIT</button>
   </section>
   
   <section class="thank-you-section">
-      <img src="./images/illustration-thank-you.svg" alt="">
+      <img class="thank-you-img" src="./images/illustration-thank-you.svg" alt="">
+
+      <button aria-label="select another rating" class="you-selected-btn">You selected <span class="rate-selected">-</span> out of 5</button>
+
       <h1>Thank you!</h1>
       <p>We appreciate you taking the time to give a rating. If you ever need more support, 
           don’t hesitate to get in touch!</p>
   </section>
 
-  You selected <!-- Add rating here --> out of 5
-
-  Thank you!
-
-  We appreciate you taking the time to give a rating. If you ever need more support, 
-  don’t hesitate to get in touch!
-
+  <script src="./script.js"></script>
 </body>
 </html>
